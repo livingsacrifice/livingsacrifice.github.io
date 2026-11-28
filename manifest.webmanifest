@@ -2,7 +2,7 @@
   "name": "Bacon Strategy",
   "short_name": "Bacon",
   "theme_color": "#1976d2",
-  "background_color": "#fafafa",
+  "background_color": "#1b1b38",
   "display": "standalone",
   "scope": "/",
   "start_url": "/",
