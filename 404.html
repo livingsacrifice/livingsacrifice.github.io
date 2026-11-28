@@ -16,10 +16,11 @@
 <body>
   <app-root></app-root>
   <noscript>Please enable JavaScript to continue using this application.</noscript>
-<script src="runtime.964c9c5c6ed39d83.js" type="module"></script><script src="polyfills.1bfe84656be2a69e.js" type="module"></script><script src="scripts.47c6d61c385ab521.js" defer></script><script src="main.4b247f6e6cd48ee7.js" type="module"></script>
-
-
-<script>
+  <!-- Restores a deep link that 404.html saved before it redirected here (GitHub Pages).
+       This lives in the source file so the build fingerprints the finished index.html.
+       scripts/gh-pages-postbuild.js used to add it after the build, which changed the file
+       after the service worker's list had recorded its fingerprint and broke app updates. -->
+  <script>
 (function () {
   const redirect = sessionStorage.getItem('redirect');
   if (redirect) {
@@ -27,7 +28,8 @@
     history.replaceState(null, null, redirect);
   }
 })();
-</script>
+  </script>
+<script src="runtime.964c9c5c6ed39d83.js" type="module"></script><script src="polyfills.1bfe84656be2a69e.js" type="module"></script><script src="scripts.47c6d61c385ab521.js" defer></script><script src="main.4b247f6e6cd48ee7.js" type="module"></script>
 
 
 <script>
