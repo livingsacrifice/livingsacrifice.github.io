@@ -12,7 +12,7 @@
   <style>html, body { background-color: #1b1b38; }</style>
   <meta name="robots" content="noindex, nofollow">
   <meta name="google" content="notranslate">
-<style>@charset "UTF-8";body{overscroll-behavior-y:contain}html{box-sizing:border-box}*,*:before,*:after{box-sizing:inherit}html,body{margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}body{color:var(--text-basic-color);font-family:var(--text-paragraph-font-family);font-size:var(--text-paragraph-font-size);font-weight:var(--text-paragraph-font-weight);line-height:var(--text-paragraph-line-height)}html{overscroll-behavior-y:none;height:100%;margin:0}body{overscroll-behavior-y:contain;height:100%;margin:0}*{-webkit-font-smoothing:antialiased}</style><link rel="stylesheet" href="styles.48e8b770f70b3bd1.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.48e8b770f70b3bd1.css"></noscript></head>
+<style>@charset "UTF-8";body{overscroll-behavior-y:contain}html{box-sizing:border-box}*,*:before,*:after{box-sizing:inherit}html,body{margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}body{color:var(--text-basic-color);font-family:var(--text-paragraph-font-family);font-size:var(--text-paragraph-font-size);font-weight:var(--text-paragraph-font-weight);line-height:var(--text-paragraph-line-height)}html{overscroll-behavior-y:none;height:100%;margin:0}body{overscroll-behavior-y:contain;height:100%;margin:0}*{-webkit-font-smoothing:antialiased}</style><link rel="stylesheet" href="styles.4fff6ca7fb9cb45f.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.4fff6ca7fb9cb45f.css"></noscript></head>
 <body>
   <app-root></app-root>
   <noscript>Please enable JavaScript to continue using this application.</noscript>
@@ -20,6 +20,20 @@
        This lives in the source file so the build fingerprints the finished index.html.
        scripts/gh-pages-postbuild.js used to add it after the build, which changed the file
        after the service worker's list had recorded its fingerprint and broke app updates. -->
+  <!-- The height of the window as the browser reports it, for the pages that fill the screen. On an Android phone with
+       the navigation bar on, the CSS unit for the screen height can be taller than the part that shows, and a page as
+       tall as that unit scrolls into empty space. The styles use this value in place of the unit. -->
+  <script>
+(function () {
+  function setHeight() {
+    document.documentElement.style.setProperty('--app-height', window.innerHeight + 'px');
+  }
+  setHeight();
+  window.addEventListener('resize', setHeight);
+  window.addEventListener('orientationchange', setHeight);
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', setHeight);
+})();
+  </script>
   <script>
 (function () {
   const redirect = sessionStorage.getItem('redirect');
@@ -29,6 +43,6 @@
   }
 })();
   </script>
-<script src="runtime.0b03b266b5c5107c.js" type="module"></script><script src="polyfills.1bfe84656be2a69e.js" type="module"></script><script src="scripts.2d1802f71e733f34.js" defer></script><script src="main.48a3acc152b80363.js" type="module"></script>
+<script src="runtime.71fae6e4599356d1.js" type="module"></script><script src="polyfills.1bfe84656be2a69e.js" type="module"></script><script src="scripts.2d1802f71e733f34.js" defer></script><script src="main.cdffa0c2a2925809.js" type="module"></script>
 
 </body></html>
