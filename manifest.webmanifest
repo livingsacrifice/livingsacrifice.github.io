@@ -1,5 +1,5 @@
 {
-  "name": "Bacon Strategy",
+  "name": "Bacon",
   "short_name": "Bacon",
   "theme_color": "#1976d2",
   "background_color": "#1b1b38",
@@ -49,7 +49,7 @@
       "type": "image/png"
     }
   ],
-  "description": "Bacon Strategy is a collection of small strategy, puzzle, arcade and card games, plus a Bible reader.",
+  "description": "Bacon is a collection of small strategy, puzzle, arcade and card games, plus a Bible reader.",
   "orientation": "portrait",
   "lang": "en",
   "dir": "ltr"
