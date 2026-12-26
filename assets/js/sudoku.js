@@ -28,9 +28,9 @@
         "easy":         62,
         "medium":       53,
         "hard":         44,
-        "very-hard":    35,
-        "insane":       26,
-        "inhuman":      17,
+        "very-hard":    37,
+        "insane":       30,
+        "inhuman":      30,
     };
 
     // Blank character and board representation
@@ -80,12 +80,15 @@
         e.g., 0 -> 17, and 100 -> 81.
         
         
-        By default, the puzzles are unique, uless you set `unique` to false. 
-        (Note: Puzzle uniqueness is not yet implemented, so puzzles are *not* 
-        guaranteed to have unique solutions)
+        By default, the puzzles are unique, unless you set `unique` to false.
+        (Note: Puzzle uniqueness is now implemented by solving twice with different
+        priorities)
         
         TODO: Implement puzzle uniqueness
         */
+
+        var SOLUTIONS = 0; // Track solutions locally to avoid global pollution
+
         
         // If `difficulty` is a string or undefined, convert it to a number or
         // default it to "easy" if undefined.
@@ -98,7 +101,7 @@
                 MIN_GIVENS);
         
         // Default unique to true
-        unique = unique || true;
+        unique = unique !== undefined ? unique : true;
         
         // Get a set of squares and all possible candidates for each square
         var blank_board = "";
@@ -152,10 +155,52 @@
                 var nr_givens = givens_idxs.length;
                 if(nr_givens > difficulty){
                     givens_idxs = sudoku._shuffle(givens_idxs);
+                    var originalBoard = board;
+                    var lastFewChecks = 5;
+                    //var removalStates = [board];
                     for(var i = 0; i < nr_givens - difficulty; ++i){
                         var target = parseInt(givens_idxs[i]);
-                        board = board.substr(0, target) + sudoku.BLANK_CHAR + 
+                        var newBoard = board.substr(0, target) + sudoku.BLANK_CHAR + 
                             board.substr(target + 1);
+                        board = newBoard;
+                        /*removalStates.push(board);
+                        // Check uniqueness only for the last few removals
+                        if (unique && i >= nr_givens - difficulty - lastFewChecks && i < nr_givens - difficulty) {
+                            var startTime = performance.now();
+                            var lowSol = sudoku._solveWithTimeout(board, 'low', 5000); // 5-second timeout
+                            if (!lowSol) {
+                                board = removalStates[removalStates.length - 2];
+                                continue; // No solution or timeout
+                            }
+                            SOLUTIONS = 0; // Reset for high solve
+                            var highSol = sudoku._solveWithTimeout(board, 'high', 5000); // 5-second timeout
+                            var endTime = performance.now();
+                            console.log(`Uniqueness check took ${endTime - startTime}ms for removal ${i}`);
+                            if (!highSol || !sudoku._boardsEqual(lowSol, highSol) || SOLUTIONS > 1) {
+                                board = removalStates[removalStates.length - 2]; // Revert to original if non-unique
+                                continue;
+                            }
+                        }*/
+                    }
+                    /*// Ensure exact number of clues
+                    var currentClues = board.split('').filter(c => c !== sudoku.BLANK_CHAR).length;
+                    while (currentClues > difficulty) {
+                        var randomIdx = sudoku._rand_range(NR_SQUARES);
+                        if (board[randomIdx] !== sudoku.BLANK_CHAR) {
+                            board = board.substr(0, randomIdx) + sudoku.BLANK_CHAR + board.substr(randomIdx + 1);
+                            currentClues--;
+                        }
+                    }*/
+                }
+
+                // Check uniqueness
+                if (unique) {
+                    var lowSol = sudoku.solve(board, 'low');
+                    if (!lowSol) continue; // No solution, try again
+                    SOLUTIONS = 0; // Reset for high solve
+                    var highSol = sudoku.solve(board, 'high');
+                    if (!highSol || !sudoku._boardsEqual(lowSol, highSol) || SOLUTIONS > 1) {
+                        continue; // Non-unique or multiple solutions, try again
                     }
                 }
                 
@@ -171,45 +216,58 @@
         return sudoku.generate(difficulty);
     };
 
+    
+    // Add a timeout-enabled solve function
+    sudoku._solveWithTimeout = function(board, priority, timeoutMs) {
+        var SOLUTIONS = 0;
+        var startTime = performance.now();
+        var result = sudoku.solve(board, priority);
+        if (performance.now() - startTime > timeoutMs) {
+            console.log(`Solve timed out after ${timeoutMs}ms`);
+            return null; // Indicate timeout
+        }
+        return result;
+    };
+
+    // Helper to compare boards
+    sudoku._boardsEqual = function(board1, board2) {
+        if (board1.length !== board2.length) return false;
+        for (var i = 0; i < NR_SQUARES; i++) {
+            if (board1[i] !== board2[i]) return false;
+        }
+        return true;
+    };
+
     // Solve
     // -------------------------------------------------------------------------
-    sudoku.solve = function(board, reverse){
+    sudoku.solve = function(board, priority = 'low') {
         /* Solve a sudoku puzzle given a sudoku `board`, i.e., an 81-character 
         string of sudoku.DIGITS, 1-9, and spaces identified by '.', representing the
         squares. There must be a minimum of 17 givens. If the given board has no
         solutions, return false.
         
-        Optionally set `reverse` to solve "backwards", i.e., rotate through the
-        possibilities in reverse. Useful for checking if there is more than one
-        solution.
+        `priority` can be 'low' (default) for low-to-high number priority or 'high'
+        for high-to-low number priority.
         */
-        
-        // Assure a valid board
         var report = sudoku.validate_board(board);
-        if(report !== true){
-            throw report;
-        }
-        
-        // Check number of givens is at least MIN_GIVENS
+        if (report !== true) throw report;
+
         var nr_givens = 0;
-        for(var i in board){
-            if(board[i] !== sudoku.BLANK_CHAR && sudoku._in(board[i], sudoku.DIGITS)){
+        for (var i in board) {
+            if (board[i] !== sudoku.BLANK_CHAR && sudoku._in(board[i], sudoku.DIGITS)) {
                 ++nr_givens;
             }
         }
-        if(nr_givens < MIN_GIVENS){
+        if (nr_givens < MIN_GIVENS) {
             throw "Too few givens. Minimum givens is " + MIN_GIVENS;
         }
 
-        // Default reverse to false
-        reverse = reverse || false;
-
         var candidates = sudoku._get_candidates_map(board);
-        var result = sudoku._search(candidates, reverse);
+        var result = (priority === 'high') ? sudoku._searchHigh(candidates) : sudoku._searchLow(candidates);
         
-        if(result){
+        if (result) {
             var solution = "";
-            for(var square in result){
+            for (var square in result) {
                 solution += result[square];
             }
             return solution;
@@ -291,6 +349,84 @@
         }
         
         return candidate_map;
+    };
+
+    sudoku._searchLow = function(candidates) {
+        /* Search for a solution using low-to-high number priority */
+        if (!candidates) return false;
+
+        var max_nr_candidates = 0;
+        var max_candidates_square = null;
+        for (var si in SQUARES) {
+            var square = SQUARES[si];
+            var nr_candidates = candidates[square].length;
+            if (nr_candidates > max_nr_candidates) {
+                max_nr_candidates = nr_candidates;
+                max_candidates_square = square;
+            }
+        }
+        if (max_nr_candidates === 1) return candidates;
+
+        var min_nr_candidates = 10;
+        var min_candidates_square = null;
+        for (var si in SQUARES) {
+            var square = SQUARES[si];
+            var nr_candidates = candidates[square].length;
+            if (nr_candidates < min_nr_candidates && nr_candidates > 1) {
+                min_nr_candidates = nr_candidates;
+                min_candidates_square = square;
+            }
+        }
+
+        var min_candidates = candidates[min_candidates_square];
+        for (var vi = 0; vi < min_candidates.length; vi++) {
+            var val = min_candidates[vi];
+            var candidates_copy = JSON.parse(JSON.stringify(candidates));
+            var candidates_next = sudoku._searchLow(
+                sudoku._assign(candidates_copy, min_candidates_square, val)
+            );
+            if (candidates_next) return candidates_next;
+        }
+        return false;
+    };
+
+    sudoku._searchHigh = function(candidates) {
+        /* Search for a solution using high-to-low number priority */
+        if (!candidates) return false;
+
+        var max_nr_candidates = 0;
+        var max_candidates_square = null;
+        for (var si in SQUARES) {
+            var square = SQUARES[si];
+            var nr_candidates = candidates[square].length;
+            if (nr_candidates > max_nr_candidates) {
+                max_nr_candidates = nr_candidates;
+                max_candidates_square = square;
+            }
+        }
+        if (max_nr_candidates === 1) return candidates;
+
+        var min_nr_candidates = 10;
+        var min_candidates_square = null;
+        for (var si in SQUARES) {
+            var square = SQUARES[si];
+            var nr_candidates = candidates[square].length;
+            if (nr_candidates < min_nr_candidates && nr_candidates > 1) {
+                min_nr_candidates = nr_candidates;
+                min_candidates_square = square;
+            }
+        }
+
+        var min_candidates = candidates[min_candidates_square];
+        for (var vi = min_candidates.length - 1; vi >= 0; vi--) {
+            var val = min_candidates[vi];
+            var candidates_copy = JSON.parse(JSON.stringify(candidates));
+            var candidates_next = sudoku._searchHigh(
+                sudoku._assign(candidates_copy, min_candidates_square, val)
+            );
+            if (candidates_next) return candidates_next;
+        }
+        return false;
     };
 
     sudoku._search = function(candidates, reverse){
@@ -381,6 +517,51 @@
         // candidates without finding an answer, there isn't one. Return false.
         return false;
     };
+
+    sudoku._countSteps = function(candidates) {
+        /* Count the number of steps (recursive calls) to solve */
+        var steps = 0;
+        
+        function search(candidates) {
+            if (!candidates) return false;
+            
+            var max_nr_candidates = 0;
+            var max_candidates_square = null;
+            for (var si in SQUARES) {
+                var square = SQUARES[si];
+                var nr_candidates = candidates[square].length;
+                if (nr_candidates > max_nr_candidates) {
+                    max_nr_candidates = nr_candidates;
+                    max_candidates_square = square;
+                }
+            }
+            if (max_nr_candidates === 1) return true;
+            
+            var min_nr_candidates = 10;
+            var min_candidates_square = null;
+            for (var si in SQUARES) {
+                var square = SQUARES[si];
+                var nr_candidates = candidates[square].length;
+                if (nr_candidates < min_nr_candidates && nr_candidates > 1) {
+                    min_nr_candidates = nr_candidates;
+                    min_candidates_square = square;
+                }
+            }
+            
+            var min_candidates = candidates[min_candidates_square];
+            for (var vi = 0; vi < min_candidates.length; vi++) {
+                steps++;
+                var candidates_copy = JSON.parse(JSON.stringify(candidates));
+                if (search(sudoku._assign(candidates_copy, min_candidates_square, min_candidates[vi]))) {
+                    return true;
+                }
+            }
+            return false;
+        }
+        
+        search(candidates);
+        return steps;
+    };    
 
     sudoku._assign = function(candidates, square, val){
         /* Eliminate all values, *except* for `val`, from `candidates` at 
