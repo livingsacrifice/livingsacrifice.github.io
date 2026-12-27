@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798369139510,
+  "timestamp": 1798384541760,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -11,14 +11,14 @@
         "ignoreVary": true
       },
       "urls": [
-        "/827.c7606b5e43e6b750.js",
-        "/921.24a8c2b409145d20.js",
+        "/827.cf8fc4a3eac5b3cb.js",
+        "/921.f6adc587f3e5c825.js",
         "/favicon.ico",
         "/index.html",
-        "/main.c6fda2ebdcc4b3dc.js",
+        "/main.94c2e4d6f63a7dfc.js",
         "/manifest.webmanifest",
         "/polyfills.1bfe84656be2a69e.js",
-        "/runtime.3d52c33ae736d451.js",
+        "/runtime.126cf5f8f18a398b.js",
         "/scripts.2d1802f71e733f34.js",
         "/styles.4fff6ca7fb9cb45f.css"
       ],
@@ -260,8 +260,8 @@
   ],
   "dataGroups": [],
   "hashTable": {
-    "/827.c7606b5e43e6b750.js": "95168e4af86df4e20627894167c6fe82bc22a43d",
-    "/921.24a8c2b409145d20.js": "76b0c68b607beac69bcb011eeb5be439280b0ace",
+    "/827.cf8fc4a3eac5b3cb.js": "b7ed21be518b5a821252332d181c9f58ff17ba8d",
+    "/921.f6adc587f3e5c825.js": "f4359337f7b5e73abba89ce689081a73c9016d9a",
     "/assets/bible/amp_verses_a.csv": "14436d3911995054f8a623efce888e0dba042a83",
     "/assets/bible/amp_verses_b.csv": "2e3d9346769039fd7cc3ed8c5e50939cf9e7f160",
     "/assets/bible/amp_verses_c.csv": "faa3529d37a5f6d5443827c7526bd8d666314af3",
@@ -485,11 +485,11 @@
     "/assets/roms/Sandworm.bin": "0104ca0b58b7349a34184e538db6f29cfef8fd40",
     "/assets/roms/roms.json": "3d17e20457a9a20a9b0fc7f4cdf0779c07dcae44",
     "/favicon.ico": "e8bade23b659c24ea3c536ed70d90c5e42b71097",
-    "/index.html": "f667489c579a3926cca15c90870374ed37d1b5de",
-    "/main.c6fda2ebdcc4b3dc.js": "6a168cebff9622465f618693c8703eb4d15653c7",
+    "/index.html": "5f1588954197e20b09023aa9743b2e33d98f335f",
+    "/main.94c2e4d6f63a7dfc.js": "d4ceda3e8a5f5325298d0e03704e4cfcfd827df8",
     "/manifest.webmanifest": "c8511e29d068b8717ccf0ef6ca429b7f9cc90606",
     "/polyfills.1bfe84656be2a69e.js": "2be7e2e4b097919d8beb72a6414b38a8792be183",
-    "/runtime.3d52c33ae736d451.js": "9ee7a6d82f2ddef26a5b111d30d9f324c03bcc09",
+    "/runtime.126cf5f8f18a398b.js": "7335203e65799afa1f8d3b61e3920a86c72fe57f",
     "/scripts.2d1802f71e733f34.js": "bdc451ee8342779e83f0f3918686a6be309329dc",
     "/styles.4fff6ca7fb9cb45f.css": "049b1e9d7a5db4dc3b91692a6752da0782c49cf1"
   },
