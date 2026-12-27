@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798315810854,
+  "timestamp": 1798341989579,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -12,13 +12,13 @@
       },
       "urls": [
         "/827.c7606b5e43e6b750.js",
-        "/921.626ff2525f953c12.js",
+        "/921.24a8c2b409145d20.js",
         "/favicon.ico",
         "/index.html",
-        "/main.8dc2e396faed9ce8.js",
+        "/main.d3bed9dab3bff5fb.js",
         "/manifest.webmanifest",
         "/polyfills.1bfe84656be2a69e.js",
-        "/runtime.ab6529116fd5c52d.js",
+        "/runtime.3d52c33ae736d451.js",
         "/scripts.2d1802f71e733f34.js",
         "/styles.4fff6ca7fb9cb45f.css"
       ],
@@ -261,7 +261,7 @@
   "dataGroups": [],
   "hashTable": {
     "/827.c7606b5e43e6b750.js": "95168e4af86df4e20627894167c6fe82bc22a43d",
-    "/921.626ff2525f953c12.js": "149a8210a5b71198b555e2599a059663c8999b2e",
+    "/921.24a8c2b409145d20.js": "76b0c68b607beac69bcb011eeb5be439280b0ace",
     "/assets/bible/amp_verses_a.csv": "14436d3911995054f8a623efce888e0dba042a83",
     "/assets/bible/amp_verses_b.csv": "2e3d9346769039fd7cc3ed8c5e50939cf9e7f160",
     "/assets/bible/amp_verses_c.csv": "faa3529d37a5f6d5443827c7526bd8d666314af3",
@@ -485,11 +485,11 @@
     "/assets/roms/Sandworm.bin": "0104ca0b58b7349a34184e538db6f29cfef8fd40",
     "/assets/roms/roms.json": "3d17e20457a9a20a9b0fc7f4cdf0779c07dcae44",
     "/favicon.ico": "e8bade23b659c24ea3c536ed70d90c5e42b71097",
-    "/index.html": "2d6c9b08627c807beb09ad32cd76c2c344944801",
-    "/main.8dc2e396faed9ce8.js": "a8127ba4395a65eb5d89a2ad275e1b3469d97a40",
+    "/index.html": "d21851c3635db1b2011ce12e9f1b47fcab71dd29",
+    "/main.d3bed9dab3bff5fb.js": "642ef13fcdec4dd0c5ca43e5a9e63b09c5c13538",
     "/manifest.webmanifest": "c8511e29d068b8717ccf0ef6ca429b7f9cc90606",
     "/polyfills.1bfe84656be2a69e.js": "2be7e2e4b097919d8beb72a6414b38a8792be183",
-    "/runtime.ab6529116fd5c52d.js": "b29f45b3728f89768d5648275aedd7b378d32c7b",
+    "/runtime.3d52c33ae736d451.js": "9ee7a6d82f2ddef26a5b111d30d9f324c03bcc09",
     "/scripts.2d1802f71e733f34.js": "bdc451ee8342779e83f0f3918686a6be309329dc",
     "/styles.4fff6ca7fb9cb45f.css": "049b1e9d7a5db4dc3b91692a6752da0782c49cf1"
   },
