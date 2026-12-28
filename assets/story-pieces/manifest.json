@@ -52,7 +52,15 @@
       "id": "joseph",
       "file": "joseph.mp3",
       "seconds": 23.28,
-      "textSha256": "ada2bd14172e73238565d9e9594c7ff8a677767418b650acf56371238ad36d52",
+      "textSha256": "f8d6fd41c3c42a7402c56b7206f9734aa8b4864e7b7ed682487a2e0b2337a49c",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "joseph-brothers",
+      "file": "joseph-brothers.mp3",
+      "seconds": 31.78,
+      "textSha256": "d8a5e83421f120a23bda88e205beb9de586fc5cb557b425c3cc6db9820c44025",
       "voice": "af_heart",
       "speed": 0.9
     },
@@ -81,6 +89,14 @@
       "speed": 0.9
     },
     {
+      "id": "manna",
+      "file": "manna.mp3",
+      "seconds": 28.58,
+      "textSha256": "2efdc7affde182556647d9f7c63de146fed4a016f24888ab45ca8419b9d947ba",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
       "id": "commandments",
       "file": "commandments.mp3",
       "seconds": 26.93,
@@ -93,6 +109,14 @@
       "file": "jericho.mp3",
       "seconds": 30.38,
       "textSha256": "058d1b6def1c047d94252d971d3984be4b841cfb9c6560b7e03c05b11458dcee",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "gideon",
+      "file": "gideon.mp3",
+      "seconds": 33.26,
+      "textSha256": "11cf95e7163ee68a1d0f8835c9fdbfaca768749d4cab3c3933354bdc1bffc5bb",
       "voice": "af_heart",
       "speed": 0.9
     },
@@ -137,10 +161,18 @@
       "speed": 0.9
     },
     {
-      "id": "jonah",
-      "file": "jonah.mp3",
-      "seconds": 29.02,
-      "textSha256": "ccafcd8f28b6885180d46d0a7f7dcf684b27f93741d30c50437bdbd847594e82",
+      "id": "nehemiah",
+      "file": "nehemiah.mp3",
+      "seconds": 32.02,
+      "textSha256": "579ea3c3ff47254cd51ef93a9bc63c903d1d076c9dceaafe1ae12844708ccfff",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "esther",
+      "file": "esther.mp3",
+      "seconds": 31.27,
+      "textSha256": "73cc98fb5ccb0aba5e0f51690ca58b12ecda13a028d2aef2096b4ad25a8c1753",
       "voice": "af_heart",
       "speed": 0.9
     },
@@ -161,6 +193,14 @@
       "speed": 0.9
     },
     {
+      "id": "jonah",
+      "file": "jonah.mp3",
+      "seconds": 29.02,
+      "textSha256": "ccafcd8f28b6885180d46d0a7f7dcf684b27f93741d30c50437bdbd847594e82",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
       "id": "manger",
       "file": "manger.mp3",
       "seconds": 22.68,
@@ -172,7 +212,7 @@
       "id": "shepherds",
       "file": "shepherds.mp3",
       "seconds": 22.9,
-      "textSha256": "6e7c70c50008a81e4c57f8aacc963061edc3bf0d0614ff524c7d87f9cf6babe1",
+      "textSha256": "0f3a9968071718590b7f4f102a47376f4dcebd19e98d224a7650957f3f5b0452",
       "voice": "af_heart",
       "speed": 0.9
     },
@@ -180,7 +220,23 @@
       "id": "wise-men",
       "file": "wise-men.mp3",
       "seconds": 22.3,
-      "textSha256": "c79cf5450456dc7fb3896ea0e85903b90054b4aeee2189d0c90da9efd66384e7",
+      "textSha256": "782b28831378cccfef6ce1e49da340180c84fc801a0c0c53d4e40efd1f828bf9",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "baptism",
+      "file": "baptism.mp3",
+      "seconds": 29.95,
+      "textSha256": "08932b8ecb667e2228aa3f4b42f035bab3f61df14d035449ac636631552c9b9b",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "fishermen",
+      "file": "fishermen.mp3",
+      "seconds": 28.92,
+      "textSha256": "0dac60275da84098c15965405854ceff63cbe285a1499854e51eac88e93750b1",
       "voice": "af_heart",
       "speed": 0.9
     },
@@ -197,6 +253,14 @@
       "file": "loaves-fish.mp3",
       "seconds": 26.66,
       "textSha256": "a630334b776561a59d082d133b1720ab359e92c645ae21a3051ce051c333d2d2",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "walk-water",
+      "file": "walk-water.mp3",
+      "seconds": 35.76,
+      "textSha256": "8b646bfb85032c0b2ceb64334944e5c6a07f4f0931029848bb0afe4ea3edd47e",
       "voice": "af_heart",
       "speed": 0.9
     },
@@ -233,10 +297,26 @@
       "speed": 0.9
     },
     {
+      "id": "palm-sunday",
+      "file": "palm-sunday.mp3",
+      "seconds": 31.08,
+      "textSha256": "666f825417311547253f0c7068f920951895d63aaf22fabc3cbc85cc789efd7a",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
       "id": "empty-tomb",
       "file": "empty-tomb.mp3",
       "seconds": 28.85,
       "textSha256": "5a3a7367493d2ae3748ae5faf6bc2eca69f66bd08b330cec8eaae726b9ac532f",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "ascension",
+      "file": "ascension.mp3",
+      "seconds": 28.01,
+      "textSha256": "5f64f37da04d99173d5d707289fdde923f89fae2d16e4cdf7c845aec90f575e5",
       "voice": "af_heart",
       "speed": 0.9
     }
