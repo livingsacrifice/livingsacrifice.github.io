@@ -1,0 +1,250 @@
+{
+  "stories": [
+    {
+      "id": "creation",
+      "file": "creation.mp3",
+      "seconds": 25.01,
+      "textSha256": "7b2958194c15cede61f87031125dc1fb60e8d1d7eb07a9ed485869c037c0c239",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "eden",
+      "file": "eden.mp3",
+      "seconds": 23.47,
+      "textSha256": "1c1ffbdac88713310cd81e1f3b0a6dbf2afcba20f05eb4dfe5d1b3abee37a96f",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "noah",
+      "file": "noah.mp3",
+      "seconds": 33.77,
+      "textSha256": "8fa0f5c53e9d89daa22b1669d6e1ccefd8426c71a39f2de23337b761724e6433",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "babel",
+      "file": "babel.mp3",
+      "seconds": 23.9,
+      "textSha256": "36253d3cf12a943d503000e99d8ff15b2db3728300dabd114e58e00d354c4de5",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "abraham",
+      "file": "abraham.mp3",
+      "seconds": 22.3,
+      "textSha256": "eb7d7cf019b18da534c3924eed2d980ce4cdb70ddb5d63f1cc5d3da2c535555a",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "jacob",
+      "file": "jacob.mp3",
+      "seconds": 21.12,
+      "textSha256": "153479b4d99eefc98311f601c92cf25227c0e929123bb038159847b1514eacc3",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "joseph",
+      "file": "joseph.mp3",
+      "seconds": 23.28,
+      "textSha256": "ada2bd14172e73238565d9e9594c7ff8a677767418b650acf56371238ad36d52",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "moses-basket",
+      "file": "moses-basket.mp3",
+      "seconds": 27.34,
+      "textSha256": "dc5acfa5038988b60c5c9157299b2ba6b12c90743dc2ef42b0ebccc8c717e28a",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "burning-bush",
+      "file": "burning-bush.mp3",
+      "seconds": 24.12,
+      "textSha256": "7e1d8b2d20215f12f9238eef3cf8e0a7b79e99934811ce37d496e4edb4667767",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "red-sea",
+      "file": "red-sea.mp3",
+      "seconds": 30.82,
+      "textSha256": "ab4951d8cb20ff4af4a4a4f0e9ec694d864c7b819551af395331f4fda4347009",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "commandments",
+      "file": "commandments.mp3",
+      "seconds": 26.93,
+      "textSha256": "b5823dd24503d024d03fe969242c65d9282ae1ca2a01930fa9c077f5e5b5c6bf",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "jericho",
+      "file": "jericho.mp3",
+      "seconds": 30.38,
+      "textSha256": "058d1b6def1c047d94252d971d3984be4b841cfb9c6560b7e03c05b11458dcee",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "ruth",
+      "file": "ruth.mp3",
+      "seconds": 29.16,
+      "textSha256": "d5a0d8d78a2d6251fee0aac11ae754428386ad7ebdcda9dfedaeeedc2c2e6559",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "samuel",
+      "file": "samuel.mp3",
+      "seconds": 26.78,
+      "textSha256": "38435811f3e58a27321e5a2660082ef9f9ac4af16a9b629d03fba22ec6cd4b66",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "shepherd-david",
+      "file": "shepherd-david.mp3",
+      "seconds": 27.74,
+      "textSha256": "33615ba23058eed8c1f0c06a2f1e0b2a5cd51cd37ac46530ae32186f93e38897",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "david",
+      "file": "david.mp3",
+      "seconds": 25.03,
+      "textSha256": "720afa9359c7b77fc7b2ae65936091835967ec91b8c2984257f54765723308f3",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "elijah",
+      "file": "elijah.mp3",
+      "seconds": 29.42,
+      "textSha256": "44d320aedeee2fba726b09400c2167eb2627f965e9b13c2debaa4534bc2dc315",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "jonah",
+      "file": "jonah.mp3",
+      "seconds": 29.02,
+      "textSha256": "ccafcd8f28b6885180d46d0a7f7dcf684b27f93741d30c50437bdbd847594e82",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "furnace",
+      "file": "furnace.mp3",
+      "seconds": 30.24,
+      "textSha256": "d949753db06325b18df587aaa9b51d27e756182e22ae8866338679c4f2c79f25",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "daniel",
+      "file": "daniel.mp3",
+      "seconds": 28.87,
+      "textSha256": "0e908ebffc1bf66043c96190fe824b0f66f1a9d3f87e41a34f78c9ae6cfbaa0f",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "manger",
+      "file": "manger.mp3",
+      "seconds": 22.68,
+      "textSha256": "7713e70c4dec2c7152d88b3e75ca458b3425d355d361f9f4238cc104192828ff",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "shepherds",
+      "file": "shepherds.mp3",
+      "seconds": 22.9,
+      "textSha256": "6e7c70c50008a81e4c57f8aacc963061edc3bf0d0614ff524c7d87f9cf6babe1",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "wise-men",
+      "file": "wise-men.mp3",
+      "seconds": 22.3,
+      "textSha256": "c79cf5450456dc7fb3896ea0e85903b90054b4aeee2189d0c90da9efd66384e7",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "storm",
+      "file": "storm.mp3",
+      "seconds": 25.1,
+      "textSha256": "405642bf57fdb0e003bd5686198d48f41682fd5dbeaf80b7196e46e5978f8038",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "loaves-fish",
+      "file": "loaves-fish.mp3",
+      "seconds": 26.66,
+      "textSha256": "a630334b776561a59d082d133b1720ab359e92c645ae21a3051ce051c333d2d2",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "samaritan",
+      "file": "samaritan.mp3",
+      "seconds": 23.35,
+      "textSha256": "0d6a32293bd3ab3c46f03b45193b15e02f2a613dd9d2d8f12bbf12559a781992",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "lost-sheep",
+      "file": "lost-sheep.mp3",
+      "seconds": 23.09,
+      "textSha256": "c3e6e19a2e545d6922d892e586d335a02e0cc63994d9c6686a1217b4fd59222b",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "zacchaeus",
+      "file": "zacchaeus.mp3",
+      "seconds": 30.07,
+      "textSha256": "bc42fe2d68a58467b3094c766a564c800e447b1e4aa973e7e7bb9f87305df729",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "children",
+      "file": "children.mp3",
+      "seconds": 19.61,
+      "textSha256": "e2c19129567268afa479e3937fb378ff655b5686a4d6333324ff80be4ebbabd1",
+      "voice": "af_heart",
+      "speed": 0.9
+    },
+    {
+      "id": "empty-tomb",
+      "file": "empty-tomb.mp3",
+      "seconds": 28.85,
+      "textSha256": "5a3a7367493d2ae3748ae5faf6bc2eca69f66bd08b330cec8eaae726b9ac532f",
+      "voice": "af_heart",
+      "speed": 0.9
+    }
+  ],
+  "model": "Kokoro-82M via kokoro-onnx",
+  "modelFile": "kokoro-v1.0.onnx",
+  "modelSha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+  "licence": "Apache-2.0 (model weights)",
+  "sampleRate": 24000,
+  "format": "mono MP3, 64 kbit/s"
+}
