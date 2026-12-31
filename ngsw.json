@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798679575506,
+  "timestamp": 1798751892641,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -11,14 +11,14 @@
         "ignoreVary": true
       },
       "urls": [
-        "/827.be25c280e7444273.js",
-        "/921.29e316cb436d4b68.js",
+        "/827.d48f152825337bfb.js",
+        "/921.18ad2153b3214ed0.js",
         "/favicon.ico",
         "/index.html",
-        "/main.ba714105a87c6565.js",
+        "/main.eb9f6bcc8c49baf4.js",
         "/manifest.webmanifest",
         "/polyfills.1bfe84656be2a69e.js",
-        "/runtime.0ecbbc670b43bc5c.js",
+        "/runtime.e5c7805eb5bab743.js",
         "/scripts.2d1802f71e733f34.js",
         "/styles.4fff6ca7fb9cb45f.css"
       ],
@@ -555,8 +555,8 @@
   ],
   "dataGroups": [],
   "hashTable": {
-    "/827.be25c280e7444273.js": "eaca5f23e158aea07920dd4e69984bdb25de8cbc",
-    "/921.29e316cb436d4b68.js": "6775c1342c37927aad5b66fd5dbe215b8566d58e",
+    "/827.d48f152825337bfb.js": "015cc869f2e2872fd576dae979dec57be24cedb0",
+    "/921.18ad2153b3214ed0.js": "5be167e683d29d4d5e01ca02ad00418d831bbf1e",
     "/assets/bible/amp_verses_a.csv": "14436d3911995054f8a623efce888e0dba042a83",
     "/assets/bible/amp_verses_b.csv": "2e3d9346769039fd7cc3ed8c5e50939cf9e7f160",
     "/assets/bible/amp_verses_c.csv": "faa3529d37a5f6d5443827c7526bd8d666314af3",
@@ -1075,11 +1075,11 @@
     "/assets/story-pieces/zacchaeus.json": "dfc5e7a1ff19b274ae8d6989b8cf81c3bd93e00e",
     "/assets/story-pieces/zacchaeus.mp3": "cab7a600bb7b1cb388993d2a91b79c364ac786b7",
     "/favicon.ico": "e8bade23b659c24ea3c536ed70d90c5e42b71097",
-    "/index.html": "4bf488b4881234ebd0d881337224394cebdb8341",
-    "/main.ba714105a87c6565.js": "b2ac68acac16e0659a65bdc126ed2cf83295be59",
+    "/index.html": "bf8570d2435ebc6e81b65d85c653e26139a48ca6",
+    "/main.eb9f6bcc8c49baf4.js": "a3c19c5326336a60a7585528931431d4b8aa039a",
     "/manifest.webmanifest": "c8511e29d068b8717ccf0ef6ca429b7f9cc90606",
     "/polyfills.1bfe84656be2a69e.js": "2be7e2e4b097919d8beb72a6414b38a8792be183",
-    "/runtime.0ecbbc670b43bc5c.js": "7ccd3dafd9875dea00edc913fd186f8d78c9d7cc",
+    "/runtime.e5c7805eb5bab743.js": "3c9cc5d97bc0254ee496342f796f68982594e4e1",
     "/scripts.2d1802f71e733f34.js": "bdc451ee8342779e83f0f3918686a6be309329dc",
     "/styles.4fff6ca7fb9cb45f.css": "049b1e9d7a5db4dc3b91692a6752da0782c49cf1"
   },
