@@ -66,7 +66,7 @@
             "Christ",
             "Sacrifice",
             "Blood",
-            "Sacrifice"
+            "Passover"
         ]
     },
     {
@@ -1394,7 +1394,7 @@
         "forbidden": [
             "Wife",
             "Jacob",
-            "Jacob",
+            "Well",
             "Esau",
             "Isaac"
         ]
@@ -1725,7 +1725,7 @@
             "Israel",
             "Priest",
             "Brother",
-            "Israel",
+            "Matthew",
             "Tribe"
         ]
     },
@@ -1944,7 +1944,7 @@
         "forbidden": [
             "Reject",
             "Sin",
-            "Reject",
+            "Doubt",
             "Believe",
             "Faith"
         ]
@@ -3150,9 +3150,9 @@
         ]
     },
     {
-        "word": "Good",
+        "word": "Good News",
         "forbidden": [
-            "News",
+            "Jesus",
             "Evangelize",
             "Story",
             "Gospel",
